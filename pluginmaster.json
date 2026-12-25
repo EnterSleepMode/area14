@@ -3,7 +3,7 @@
     "Author": "IC",
     "Name": "IC",
     "InternalName": "IC",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.2.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "目标、迷宫与幻卡收藏助手",
@@ -11,8 +11,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/EnterSleepMode/asokonameta1/main/IC.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/EnterSleepMode/asokonameta1/main/IC.zip",
     "RepoUrl": "https://github.com/EnterSleepMode/asokonameta1",
-    "LastUpdate": 1798184091
+    "LastUpdate": 1798184868,
+    "Changelog": "新增总开关、八项独立开关和恢复默认设置。输入 /ic 打开偏好设置。"
   }
 ]
-
-
