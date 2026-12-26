@@ -1,3 +1,4 @@
-{"Author":"IC","Name":"IC","InternalName":"IC","AssemblyVersion":"0.3.0.0","DalamudApiLevel":15,"ApplicableVersion":"any","Punchline":"目标、迷宫与幻卡收藏助手","Description":"输入 /ic 打开液态玻璃面板，查看目标距离、迷宫层数、幻卡图鉴和金碟币进度。"}
+{"Author":"IC","Name":"IC","InternalName":"IC","AssemblyVersion":"0.4.0.0","DalamudApiLevel":15,"ApplicableVersion":"any","Punchline":"金碟、旅馆、幻卡与战斗信息助手","Description":"输入 /ic 打开液态玻璃面板，查看目标距离、迷宫层数、幻卡图鉴和金碟币进度。"}
+
 
 

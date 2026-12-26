@@ -3,15 +3,15 @@
     "Author": "IC",
     "Name": "IC",
     "InternalName": "IC",
-    "AssemblyVersion": "0.2.0.0",
+    "AssemblyVersion": "0.4.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "目标、迷宫与幻卡收藏助手",
-    "Description": "输入 /ic 打开液态玻璃面板，查看目标距离、迷宫层数、幻卡图鉴和金碟币进度。",
+    "Punchline": "金碟、旅馆、幻卡与战斗信息助手",
+    "Description": "输入 /ic 打开中文面板，查看旅馆解题提示、金碟位置建议、幻卡卡组、跳跳乐奖牌及战斗信息。支持独立窗口。",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/EnterSleepMode/asokonameta1/main/IC.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/EnterSleepMode/asokonameta1/main/IC.zip",
     "RepoUrl": "https://github.com/EnterSleepMode/asokonameta1",
-    "LastUpdate": 1798184868,
-    "Changelog": "新增总开关、八项独立开关和恢复默认设置。输入 /ic 打开偏好设置。"
+    "LastUpdate": 1798264817,
+    "Changelog": "v0.4.0 预览版新增 11 项独立开关，涵盖旅馆玩具箱、金碟推算、幻卡组卡、跳跳乐奖牌和本地记录。支持弹出窗口、最小化及页面记忆。新增项默认关闭。推盘和翻牌代点须另行启动，可用 /ic stop 停止。尚未完成游戏内验证。"
   }
 ]
